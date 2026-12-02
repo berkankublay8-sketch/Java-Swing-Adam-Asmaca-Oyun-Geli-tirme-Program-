@@ -46,6 +46,10 @@ Bu bölüm, mevcut kaynak kodu ve proje belgelerine göre teknik aşamaları anl
 
 ## Tarayıcı demosu
 
+**[Vercel’de Adam Asmaca’yı oyna](https://berkan-adam-asmaca-demo-berkan6.vercel.app/)**
+
+Yayımlanan web sürümünde harf ve kelime tahmini, tur başına bir ipucu, süre sayacı ve tur geçmişi var. Geçmiş bu tarayıcıda saklanır. Masaüstü sürümünün kurulum adımları aşağıdadır.
+
 Mevcut sürüm Java Swing ve Windows’taki yerel dosya yollarıyla çalışıyor. Tarayıcıda oynanabilen bir demo için arayüz ve oyun akışı HTML, CSS ve JavaScript ile ayrı bir web sürümü olarak hazırlanabilir. [Vercel dağıtım belgeleri](https://vercel.com/docs/deployments).
 
 ---
