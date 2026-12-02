@@ -34,6 +34,22 @@ Bu proje, 2. sınıf 2. dönemde görülen **5 farklı dersin** konularından ol
 
 ---
 
+## Geliştirme süreci
+
+Bu bölüm, mevcut kaynak kodu ve proje belgelerine göre teknik aşamaları anlatır.
+
+1. **Kapsam ve kelime havuzu.** Programlama Dilleri 2 dönem projesi için beş dersten terimler seçildi. Oyun her turda yerel kelime dosyasından rastgele bir kelime seçiyor.
+2. **Arayüz ve giriş.** Java Swing ile şifre belirleme, giriş ve oyun ekranları oluşturuldu. Yerel dosya işlemleri `DosyaYonetici` sınıfında toplandı.
+3. **Oyun döngüsü.** Harf ve kelime tahmini, dinamik harf kutuları, yanlış tahmin takibi ve zaman sayacı bir araya getirildi. Tur, doğru tahminle veya yanlış hakkı dolduğunda sona eriyor.
+4. **İpucu, sözlük ve kayıtlar.** Tur başına bir ipucu, kelime sözlüğü, skor geçmişi ve giriş kayıtları eklendi. Skorlar ve giriş denemeleri yerel metin dosyalarında saklanıyor.
+5. **Proje sunumu.** Kurulum adımları belgelendi ve girişten oyun sonucuna kadar ekranlar [GitHub’a yüklenen görsellerle](https://github.com/berkankublay8-sketch/JavaSwing-AdamAsmaca-Oyunu/commit/c9a5412d16a5d014f7bb4b1021bb603efd79311a) gösterildi.
+
+## Tarayıcı demosu
+
+Mevcut sürüm Java Swing ve Windows’taki yerel dosya yollarıyla çalışıyor. Tarayıcıda oynanabilen bir demo için arayüz ve oyun akışı HTML, CSS ve JavaScript ile ayrı bir web sürümü olarak hazırlanabilir. [Vercel dağıtım belgeleri](https://vercel.com/docs/deployments).
+
+---
+
 ## 🖼️ Ekran Görüntüleri
 
 ### 🔐 Şifre Ekranı
