@@ -44,14 +44,6 @@ Bu bölüm, mevcut kaynak kodu ve proje belgelerine göre teknik aşamaları anl
 4. **İpucu, sözlük ve kayıtlar.** Tur başına bir ipucu, kelime sözlüğü, skor geçmişi ve giriş kayıtları eklendi. Skorlar ve giriş denemeleri yerel metin dosyalarında saklanıyor.
 5. **Proje sunumu.** Kurulum adımları belgelendi ve girişten oyun sonucuna kadar ekranlar [GitHub’a yüklenen görsellerle](https://github.com/berkankublay8-sketch/JavaSwing-AdamAsmaca-Oyunu/commit/c9a5412d16a5d014f7bb4b1021bb603efd79311a) gösterildi.
 
-## Tarayıcı demosu
-
-**[Vercel’de Adam Asmaca’yı oyna](https://berkan-adam-asmaca-demo-berkan6.vercel.app/)**
-
-Yayımlanan web sürümünde harf ve kelime tahmini, tur başına bir ipucu, süre sayacı ve tur geçmişi var. Geçmiş bu tarayıcıda saklanır. Masaüstü sürümünün kurulum adımları aşağıdadır.
-
-Mevcut sürüm Java Swing ve Windows’taki yerel dosya yollarıyla çalışıyor. Tarayıcıda oynanabilen bir demo için arayüz ve oyun akışı HTML, CSS ve JavaScript ile ayrı bir web sürümü olarak hazırlanabilir. [Vercel dağıtım belgeleri](https://vercel.com/docs/deployments).
-
 ---
 
 ## 🖼️ Ekran Görüntüleri
